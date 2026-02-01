@@ -202,8 +202,8 @@ This project is licensed under the MIT License. You are free to use, modify, and
 
 ## 📧 **Contact**
 
-For questions or support, please email [support@fertilitycare.com](mailto:support@fertilitycare.com).
+For questions or support, please email [nissan5301@gmail.com](mailto:nissan5301@gmail.com).
 
 ---
 
-Made with ❤️ by the Fertility Care Development Team.
+Made with ❤️ by Nishan Bhattarai.
